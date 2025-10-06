@@ -103,6 +103,27 @@ a {
 	border: 4px solid rgb(79, 104, 186);
 }
 
+/* Sub Styling */
+
+.sub-container {
+	display: flex;
+	flex-direction: column;
+	background-color: #eeeeee;
+	padding: 6rem 10rem;
+}
+
+.sub-info {
+	font-style: italic;
+	text-align: center;
+	font-size: 1.2em;
+}
+
+.sub-author {
+	display: flex;
+	justify-content: end;
+	margin-top: 1rem;
+}
+
 footer {
 	background-color: #1f2937;
 }
