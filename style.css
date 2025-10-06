@@ -7,8 +7,6 @@
 
 body {
 	height: 100vh;
-	display: flex;
-	flex-direction: column;
 }
 
 /* Header styling */
@@ -22,7 +20,6 @@ header {
 }
 
 .title-info h1 {
-	width: 400px;
 	font-size: 48px;
 	color: #f9faf8;
 	font-weight: 900;
@@ -33,7 +30,6 @@ header {
 .title-info p {
 	font-size: 18px;
 	color: #e5e7eb;
-	width: 450px;
 	margin-bottom: 5px;
 }
 
@@ -63,7 +59,7 @@ a {
 
 .logo-links {
 	display: flex;
-	justify-content: space-around;
+	justify-content: space-evenly;
 	gap: 20rem;
 }
 
