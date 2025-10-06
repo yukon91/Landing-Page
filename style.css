@@ -63,13 +63,13 @@ a {
 	gap: 20rem;
 }
 
-.header-button {
+button {
 	background-color: #3882f6;
 	color: #ffff;
 	width: 7rem;
 	padding: 8px;
 	border: none;
-	border-radius: 5px;
+	border-radius: 8px;
 	cursor: pointer;
 }
 
@@ -124,6 +124,33 @@ a {
 	justify-content: end;
 	margin-top: 1rem;
 	font-weight: 600;
+}
+
+.sign-up-container {
+	display: flex;
+	padding: 5rem 10rem;
+	justify-content: center;
+	color: #ffff;
+}
+
+.sign-up {
+	display: flex;
+	background-color: #3882f6;
+	padding: 3rem 6rem;
+	border-radius: 6px;
+}
+
+.sign-up button {
+	border: 1px solid #ffff;
+}
+
+.sign-up-info {
+	padding-right: 8rem;
+	flex-shrink: 1;
+}
+
+.sign-up-info h5 {
+	font-size: 1em;
 }
 
 footer {
