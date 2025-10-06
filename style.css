@@ -65,6 +65,16 @@ a {
 	gap: 20rem;
 }
 
+.header-button {
+	background-color: #3882f6;
+	color: #ffff;
+	width: 7rem;
+	padding: 8px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
 .flex-container img {
 	width: 120px;
 	height: 120px;
