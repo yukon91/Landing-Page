@@ -116,12 +116,14 @@ a {
 	font-style: italic;
 	text-align: center;
 	font-size: 1.2em;
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .sub-author {
 	display: flex;
 	justify-content: end;
 	margin-top: 1rem;
+	font-weight: 600;
 }
 
 footer {
